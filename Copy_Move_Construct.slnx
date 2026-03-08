@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Copy_Move_Construct/Copy_Move_Construct.vcxproj" Id="40049fc6-d0a4-4952-b968-7725886ca89f" />
+</Solution>
